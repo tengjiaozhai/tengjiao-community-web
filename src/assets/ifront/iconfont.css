@@ -1,0 +1,37 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 3206828 */
+  /* Color fonts */
+  src: 
+       url('data:application/x-font-woff2;charset=utf-8;base64,d09GMgABAAAAAAMEAAwAAAAABagAAAK2AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIkAjGgZgAEwKhAyDEAE2AiQDGAsWAAQgBYF8ByAbQwTIjtRG81jY4IHPy95PUqXWdDFTmOkSLLSQjgRPcGqWdv7Ppfs2mljagAc004q7pigLjijACd07PItqPufzu73e9RH7upy3ZMVIcvrZTDYQMAPsgNByigQIZAQCBQmBWQPMyQILJCxdVogM8AA9kzwffrjYSa9QWD96jo6iIOowQ5GWS32AstCL6EOMiAEM4cBcrVzL4xiGTzXyNH0aELAOASAhXQYMVNEgAy7rPwMXFBIBFUskJAxvmrw786lG1+GAqnL0555P3NOcx3mViq6K2aXEzAeOo4iCVSRNMl4SA5Vw1XviOAmOnX74OqiHXTftXeO1+Mgdyg23xRUuCw/dSktcuGzbJve2Cvfb4T0Be9FdtF3i2nqTactJrzaL3dve/GkrjhjbVLi1WW7cfM6j1UK11cbAreuCWi9yabXUc9vpjtOPWlsrasURMbEybJdPu5WXVDsz671X7woxfcMe097Lt5nWKiEnPXxDBckvg+MbtyY1JyExp0fzY5M7AaMfzunlGBZx65rj0sz0ooLcbMO8L8YrDtvzspuXN9fsVoXGnfj4/Wuk6HFturNH4zbaHg3Nhe0DWrSwe/bceWs2OPyMW6sls0b5RdS+OGtvYSw9dOjixSWHTpvRoj74RUGCNmrJrFZu4WcG/1avkLHSp49PmnUav49qsI+69aq2aFbLmqYOqppzz5hpTAkYffKmyztTninWKfuNeRtz1777t672qd8s5ecPPcmp6JWnZ+rls3I6YI40IWxL3wpkkiSf/V5+ZIQCUEEpmeZaRUt2E4BKuEtlHW+OhoxQrBA47Dx7qRLMDkBl4vFDFQy0Qs3wYtQqcwzU0J+eDGUIfXjaKFrQm76MZhDdGUEU4USmSAoa5WacR8p4p7BYsUdncLWhNz0j6Y9Ww4K6XJ0yaqjjz/IAAA==') format('woff2'),
+       url('iconfont.woff?t=1646123492324') format('woff'),
+       url('iconfont.ttf?t=1646123492324') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 32px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-shoucang1-copy:before {
+  content: "\ec8d";
+}
+
+.icon-dianzan_kuai-copy:before {
+  content: "\ec8e";
+}
+
+.icon-dianzan_kuai:before {
+  content: "\ec8c";
+}
+
+.icon-shoucang1:before {
+  content: "\e8c6";
+}
+
+.icon-set-top:before {
+  content: "\e624";
+}
+
